@@ -1,0 +1,13 @@
+venv/
+venv311/
+
+__pycache__/
+*.pyc
+
+samples/*.raw
+samples/*.dmp
+samples/*.vmem
+
+forensics_report.pdf
+
+.cache/

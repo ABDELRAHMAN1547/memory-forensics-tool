@@ -1,0 +1,6 @@
+volatility3
+pyqt5
+yara-python
+pandas
+matplotlib
+reportlab
